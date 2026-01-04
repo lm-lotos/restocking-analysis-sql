@@ -1,0 +1,6 @@
+product_name,category,warehouse_location,current_stock,avg_daily_sales,days_remaining,potential_revenue_loss,restock_rank
+Python Programming Book,Books,"Dallas, TX",150,0.13,1200,39.99,1
+Coffee Maker,Home & Kitchen,"Los Angeles, CA",200,0.25,800,159.98,2
+Bluetooth Speaker,Electronics,"Seattle, WA",250,0.38,666.7,179.97,3
+Laptop Stand,Electronics,"Seattle, WA",300,0.25,1200,91.98,4
+Desk Lamp,Home & Kitchen,"Los Angeles, CA",400,0.13,3200,34.99,5
